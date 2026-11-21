@@ -561,8 +561,8 @@ overflow: hidden;
 
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 content: url('https://static.lioden.com/images/explorenew/shaman/ferusprimalday.png');
-height: 160px;
-width: 190px;
+height: 180px;
+width: 240px;
 margin-top: -30px;
 margin-right: -10px;
 }
@@ -629,8 +629,8 @@ position: absolute !important;
 top: 5% !important;
 left: 30% !important;
 z-index: 1 !important;
-width: 270px;
-height: 175px;
+width: 360px;
+height: 225px;
 transform: scaleX(-1);
 margin-bottom: -40px;
 }
@@ -640,8 +640,8 @@ position: absolute;
 top: 15% !important;
 left: 30% !important;
 z-index: 1 !important;
-width: 270px;
-height: 175px;
+width: 360px;
+height: 225px;
 transform: scaleX(-1);
 }
 
@@ -651,8 +651,8 @@ background-image: url('https://static.lioden.com/images/explorenew/shaman/felisp
 background-size: cover;
 position: fixed;
 display: block;
-height: 260px;
-width: 280px;
+height: 400px;
+width: 430px;
 right: 0px;
 bottom: 0rem;
 z-index: 100;
