@@ -1,0 +1,819 @@
+/* FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap');
+
+/* BACKGROUND */
+
+body {
+background: url('https://images2.alphacoders.com/693/thumb-1920-693742.png') center center fixed;
+background-size: cover;
+background-repeat: no-repeat;
+font-family: "Google Sans Flex", sans-serif !important;
+color: #090605 !important;
+}
+
+/* Right Side Panel Background */
+
+.container.main {
+background: linear-gradient(180deg, #d0c9acd1, #d0c9ac54);
+border-radius: 20px !important;
+box-shadow:  0 0 3px #090605,0 0 3px #090605;
+}
+
+/* Left Side Panel Background */
+
+.col-md-9 {
+background: #ffffff00;
+border-radius: 20px !important;
+}
+
+.col-md-3 .panel {
+    color: #EFE9EC;
+}
+
+/* Top + Navigation Bars */
+
+.topbar {
+background: linear-gradient(180deg, #655033, #949055);
+border: 1px solid #595323;
+color: #090605;
+border-radius: 20px;
+}
+
+.topbar a:link, .topbar a:visited, .topbar a:active {
+color: #EFE9EC;
+text-decoration: none;
+font-family: "Google Sans Flex", sans-serif;
+}
+.topbar a:hover {
+color: #DDBB57;
+transition: all 0.3s ease-in-out 0.1s;
+}
+
+.navbar {
+background: linear-gradient(180deg, #655033, #949055);
+border: 1px solid #595323;
+border-radius: 20px;
+font-family: "Google Sans Flex", sans-serif;
+}
+
+/* Navigation Bar Text & Background */
+
+.navbar li a {
+color: #4f3e27 !important;
+}
+
+.navbar li a:hover {
+background: none !important;
+transform: scale(1.2);
+color: #090605 !important;
+transition: all 0.3s ease-in-out 0.1s;
+border-radius: 10px;
+text-shadow: 0 0 2px #DCD4C2, 0 0 4px #DCD4C2;
+}
+
+/* Home & Den Banner, Left Side Panel */
+
+.breadcrumb {
+background: #949055ad !important;
+border: 1px solid #877e37d9;
+border-radius: 20px;
+}
+.breadcrumb .active {
+color: #655033;
+}
+
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+.breadcrumb::after {
+right: 20%
+}
+}
+
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+.breadcrumb::after {
+right: 20%
+}
+}
+
+
+@media only screen and (max-width: 767px) {
+.breadcrumb::after {
+right: 22%
+}
+}
+
+/* Bookmark / Switch Acc Button */
+.select-control,
+a.button,
+button.button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"]
+{
+	color: #949055;
+	border: 1px solid #3e3918;
+    background: #655033;
+	text-shadow: 1px 1px 0px #ffffff00;
+	font-weight: bold;
+	font-size: 13px;
+	padding: 3px 12px;
+	margin: 2px 0;
+	border-radius: 15px;
+}
+.select-control:hover,
+a.button:hover,
+button.button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover 
+{
+	color: #D0C9AC;
+	border: 1px solid #7b642d;
+    background: #A5873D;
+	text-shadow: 0 0 1px #655033, 0 0 1px #655033;
+	font-weight: bold;
+	font-size: 13px;
+	padding: 3px 12px;
+	margin: 2px 0;
+	border-radius: 15px;
+    transform: scale(1.1);
+    transition: transform .3s;
+}
+
+/* Alerts (adjust later) */
+.alert-danger {
+text-align: left;
+background-color: #993624c7;
+border-color: #ffffff00;
+color: #581d19;
+border-radius: 20px !important;
+}
+.alert-success {
+text-align: left;
+background-color: #595323db;
+border-color: #ffffff00;
+color: #bdb758;
+border-radius: 20px !important;
+}
+
+/* Big Den Header + Second Den Header + Sidebar Headers */
+
+h1 {
+color: #655033;
+font-size: 35px;
+text-align: center;
+font-family: "Bowlby One", sans-serif;
+
+}
+
+h2 {
+color: #655033;
+font-size: 25px;
+text-align: center;
+font-family: "Bowlby One", sans-serif;
+}
+
+h3 {
+color: #655033 !important;
+font-size: 18px !important;
+font-family: "Bowlby One", sans-serif;
+}
+
+/* Top code for sidebar border / bottom for boxes within sidebar (energy / game time / etc) */
+
+.sidebar {
+border: 0px solid #ffffff !important;
+border-radius: 0px !important;
+}
+.panel {
+background: linear-gradient(180deg, #655033, #949055) !important;
+border: 1px solid #595323 !important;
+box-shadow: 1px 1px #ffffff00 !important;
+border-radius: 10px !important;
+}
+
+/* Bar Background */
+.progress {
+background: #D0C9AC;
+border-radius: 10px !important;
+}
+
+/* Individual Bar Colors */
+
+.progress:nth-child(1) .progress-bar {
+background: linear-gradient(90deg, #DDBB57, #993624);
+border-radius: 25px !important;
+}
+.progress:nth-child(2) .progress-bar {
+background: linear-gradient(90deg, #DDBB57, #993624);
+border-radius: 25px !important;
+}
+.progress:nth-child(3) .progress-bar {
+background: linear-gradient(90deg, #DDBB57, #993624);
+border-radius: 25px !important;
+}
+.progress:nth-child(4) .progress-bar {
+background: linear-gradient(90deg, #DDBB57, #993624);
+border-radius: 25px !important;
+}
+.progress:nth-child(5) .progress-bar {
+background: linear-gradient(90deg, #DDBB57, #993624);
+border-radius: 25px !important;
+}
+
+/* Bar Text */
+.progress div {
+color: #090605 !important;
+}
+
+#commentBox {
+background: linear-gradient(90deg, #595323, #949055) !important;
+border-radius: 12px !important;
+border: 1px solid #48431b !important;
+box-shadow: 1px 1px 2px #090605 !important;
+height: 220px !important;
+}
+
+div.comment {background: #ffffff00 !important;
+border-bottom: 0px;
+font-weight: bold;
+color: #090605;}
+
+div#makeComment {background: #ffffff00 !important;
+border-radius: 10px;
+}
+
+input#comment {background: linear-gradient(90deg, #595323, #949055) !important;
+border: 1px solid #48431b !important;
+box-shadow: 1px 1px 2px #090605 !important;
+color: #090605 !important;
+}
+
+small.text-muted {color: #A5873D;}
+small.text-muted a {color: #DCD4C2;}
+
+input[type="button"].bad {background: #6C2520 !important;}
+
+#commentBox::-webkit-scrollbar {
+width: 5px;
+height: 5px;  
+}
+#commentBox::-webkit-scrollbar-track {
+background: #EFE9EC;
+border-radius: 20px;  
+}
+#commentBox::-webkit-scrollbar-thumb {
+background: linear-gradient(180deg, #655033, #595323);
+border-radius: 10px; 
+}
+
+/* Chat CSS overrides */
+
+.s-chat-message:nth-child(even) {
+background: #ddbb57db;
+color: #79622b !important;
+}
+
+.s-chat-message:nth-child(odd) {
+background: #949055db;
+color: #57501c !important;
+}
+
+.s-chat-message_timestamp /* Timestamps */ {
+	color: 	#EFE9EC !important;
+}
+
+#fra_chatContainer .channelMenu .channelSwitcher {
+color: #655033;
+}
+#fra_chatContainer .channelMenu .channelSwitcher:hover {
+background: #DDBB57;
+color: #090605;
+}
+#fra_chatContainer .channelMenu .channelSwitcher.active {
+background: #DDBB57;
+color: #090605;
+}
+
+.s-chat-message_claim {
+background: #993624;
+border-bottom: 1px solid #ffffff00;
+color: #ffa099;
+}
+
+.s-chat-message__pinned /* Pinned Message */ {
+	background: #6C2520 !important;
+        color: 	#D0C9AC !important;
+	border: 1px solid #ffffff00 !important;
+}
+
+/* Lion Info Table Panel */
+
+.table {
+background: linear-gradient(180deg, #A5873D, #DDBB57) !important;
+border: solid #705920 !important;
+border-width: 1px !important;
+border-collapse: separate;
+border-radius: 10px;
+box-shadow: 1px 1px 2px #090605 !important;
+}
+
+/* Lion Info Panel Headers */
+
+.table .top, .table th {
+background: linear-gradient(180deg, #655033, #6550338a);
+padding: 8px 20px;
+font-size: 15px;
+font-weight: normal;
+border-radius: 10px;
+font-family: "Bowlby One", sans-serif;
+}
+
+.table .bottom {
+text-align: center;
+background: linear-gradient(180deg, #6550338a, #655033);
+border-radius: 10px;
+font-family: "Bowlby One", sans-serif;
+}
+
+/* Code for Lead's Name Link on the Info Table */
+
+.table .top a:link, .table .top a:active, .table .top a:visited, .table th a:link, .table th a:active, .table th a:visited {
+color: #453219;
+border-bottom: 1px none #ffffff00 !important;
+}
+.table .top a:hover, .table th a:hover {
+color: #090605;
+transition: all 0.3s ease-in-out 0.2s;
+}
+
+/* Code for Link at bottom of Info Table, the number of muties in pride */
+
+.table .bottom a:link, .table .bottom a:visited, .table .bottom a:active {
+color: #453219;
+text-decoration: none;
+}
+.table .bottom a:hover {
+text-decoration: none;
+color: #090605;
+transition: all 0.3s ease-in-out 0.2s;
+}
+
+/* Color inside lion info panel box */
+
+.inner-table .left {
+background: #65503399 !important;
+color: #453219 !important;
+text-align: center;
+border-radius: 12px !important;
+font-family: "Bowlby One", sans-serif !important;
+font-size: 12px;
+}
+
+.inner-table .right {
+background: none;
+border-radius: 0px !important;
+text-align: center;
+}
+td.right {
+border-radius: 0px !important;
+}
+.right_odd {
+background: none !important;
+}
+
+/* Changes color behind Unsorted, Caves, etc */
+
+.cave-grid,
+.mound-grid {
+background: linear-gradient(90deg, #A5873D, #DDBB57);
+border: solid #705920 !important;
+border-width: 1px !important;
+border-radius: 10px !important;
+box-shadow: 1px 1px 2px #090605 !important;
+}
+
+.cave-grid:hover {
+transform: scale(1.1);
+transition: transform .2s;
+}
+.mound-grid:hover {
+transform: scale(1.1);
+transition: transform .2s;
+}
+
+/* Feed All Play All */
+
+.feature {
+background: linear-gradient(180deg, #A5873D, #DDBB57) !important;
+border-color: #705920 !important;
+border-style: solid !important;
+border-width: 1px !important;
+border-radius: 10px !important;
+}
+
+/* Dynasty, Beetle Book, etc */
+
+.feature,
+div.left {
+background: linear-gradient(180deg, #A5873D, #DDBB57);
+border: 1px solid #705920;
+border-radius: 20px !important;
+box-shadow: 1px 1px 2px #090605 !important;
+}
+div.col-md-3.col-sm-6.col-xs-6.mb-2.dynastylist {
+width: 20%;}
+
+img[src$="den_beetlebook.png"] {
+background: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a02d4825-bfcb-4102-b77e-467eab42ebb2/d8jgf6u-3ab1353a-c6d0-4f9a-bff7-a1ab5375333f.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hMDJkNDgyNS1iZmNiLTQxMDItYjc3ZS00NjdlYWI0MmViYjIvZDhqZ2Y2dS0zYWIxMzUzYS1jNmQwLTRmOWEtYmZmNy1hMWFiNTM3NTMzM2YuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.x90Jq1guFtigBEFV--M7m4kUXnWbr8NvVa1l1FifmoU') !important;
+width: 0;
+height: 0;
+padding-top: 60px !important;
+padding-right: 30px;
+background-size: 45% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+img[src$="den_showcase.png"] {
+background: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e79415c0-a34f-4c80-9308-18507a006b0d/d93c84h-15fc423e-25b5-49ed-a87a-e0328c8b3328.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lNzk0MTVjMC1hMzRmLTRjODAtOTMwOC0xODUwN2EwMDZiMGQvZDkzYzg0aC0xNWZjNDIzZS0yNWI1LTQ5ZWQtYTg3YS1lMDMyOGM4YjMzMjguZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.H5xe5XroFaH712dq8YW8iKCIJitFRLlgMcmNv3wRT3Y') !important;
+width: 0;
+height: 0;
+padding-top: 60px !important;
+padding-right: 30px;
+background-size: 45% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+img[src$="den_achievements.png"] {
+background: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e79415c0-a34f-4c80-9308-18507a006b0d/d6f69ry-d6aaf0dc-3cc0-4cc2-bfb2-68e2e957a05b.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lNzk0MTVjMC1hMzRmLTRjODAtOTMwOC0xODUwN2EwMDZiMGQvZDZmNjlyeS1kNmFhZjBkYy0zY2MwLTRjYzItYmZiMi02OGUyZTk1N2EwNWIuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.J7vEfs4ilqM6LbEHzvl9c2POuKsc_3qJPzmggkYlaO0') !important;
+width: 0;
+height: 0;
+padding-top: 60px !important;
+padding-right: 30px;
+background-size: 45% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+img[src$="den_ancestorsfem.png"] {
+background: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e79415c0-a34f-4c80-9308-18507a006b0d/d6f63dl-a61808af-f989-4b08-a2b9-4168d9b80bdc.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lNzk0MTVjMC1hMzRmLTRjODAtOTMwOC0xODUwN2EwMDZiMGQvZDZmNjNkbC1hNjE4MDhhZi1mOTg5LTRiMDgtYTJiOS00MTY4ZDliODBiZGMuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3Ge-YZMEDK0ahKkSq_MwWYLUoSuxyxT-OMeBksUtEI0') !important;
+width: 0;
+height: 0;
+padding-top: 60px !important;
+padding-right: 30px;
+background-size: 45% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+img[src$="den_ancestors.png"] {
+background: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/85dc5751-5725-457a-8a67-0919190a6b91/dcjc5wf-e546a84c-fd75-4e4e-88a8-5552c8e0a570.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi84NWRjNTc1MS01NzI1LTQ1N2EtOGE2Ny0wOTE5MTkwYTZiOTEvZGNqYzV3Zi1lNTQ2YTg0Yy1mZDc1LTRlNGUtODhhOC01NTUyYzhlMGE1NzAuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.vaMClbl4fHYx22_BQAHJddjPE7ntuQkmthmJJR65sKA') !important;
+width: 0;
+height: 0;
+padding-top: 60px !important;
+padding-right: 30px;
+background-size: 45% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+
+/* Block of color behind Territory Description, etc*/
+
+.table .left {
+background: none;
+border-radius: 0px;
+}
+input,
+select,
+textarea {
+background: #D0C9AC !important;
+border: none !important;
+border-radius: 10px !important;
+color: #655033 !important;
+box-shadow: none !important;
+text-shadow: none !important;
+}
+
+/* Footer all the way at bottom. For the Terms of Service, Copyright, etc at bottom of page */
+
+.footer {
+padding-top: 20px;
+margin-bottom: 30px;
+color: #ffffff !important;
+}
+.footer a:link, .footer a:visited, .footer a:active {
+color: #ffffff !important;
+border-bottom: 1px solid #ffffff;
+}
+
+/* Links */
+
+a:link, a:visited, a:active {
+color: #453219;
+text-decoration: none;
+font-weight: bold;
+}
+a:hover {
+color: #090605;
+text-decoration: none;
+font-weight: bold;
+}
+
+/* Scroll Bar Width, Backgound, Thumb */
+
+::-webkit-scrollbar {
+width: 10px;
+}
+::-webkit-scrollbar-track {
+background: #EFE9EC;
+}
+::-webkit-scrollbar-thumb {
+background: linear-gradient(180deg, #655033, #595323);
+border-radius: 10px;
+}
+
+/* Lion Icon + Avatar Opacity */
+
+div#lion_image {
+opacity: 1;
+}
+table#player img {
+opacity: 1;
+}
+.table#player hr {
+border-top-color: #00000000;
+}
+
+/* Shape of Lion + User Avatar */
+
+div#lion_image {
+	border-radius: 10% !important;
+	overflow: hidden;
+	margin-top: 15px; 
+	margin-left: 12px;
+}
+
+table#player img {
+border-radius: 10% !important;
+overflow: hidden;
+}
+
+/*Border around Lion mage*/
+div#lion_image::after {
+content: "";
+background: url('https://shared.akamai.steamstatic.com/community_assets/images/items/2723430/16b4da3516fe20a257b6be7de3f0eb4919671669.png') no-repeat;
+position: absolute;
+transform: translate(-125px, -225px);
+width: 245px;
+height: 245px;
+background-size: cover;
+}
+
+/* Logo Replacer */
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+content: url('https://i.8upload.com/image/befac76579500c92/lioden-11-23-2026.png');
+height: 100px;
+width: 200px;
+}
+
+/* Cave + Mounds Pics */
+
+div.cave-grid > img {
+    height: 145px;
+    width: 200px;
+    border-radius: 10px !important;
+    margin-bottom: 3px;
+    width: 100%;
+}
+
+img[src$="//static.lioden.com/images/layout/unsortedlionsbanner.png"] {
+    content: url('https://64.media.tumblr.com/b9509e22f6de0273389808dbc12a7ee0/tumblr_noekhndFKP1tt3v7wo3_540.gifv') !important;
+    max-width: 260px;
+	overflow: hidden;
+	padding: 0 0 5px 0;
+	margin: 0 auto;
+	margin-bottom: 15px;
+}
+img[src$="//static.lioden.com/images/layout/nestingbanner.png"] {
+    content: url('https://i.pinimg.com/originals/c1/d0/60/c1d060857ec46df48a7bb448d1ae3a2e.gif') !important;
+    max-width: 260px;
+	overflow: hidden;
+	padding: 0 0 5px 0;
+	margin: 0 auto;
+	margin-bottom: 15px;
+}
+img[src$="//static.lioden.com/images/layout/prideoverviewbanner.png"] {
+    content: url('https://img.wattpad.com/f2376dd9dff9d2873eefdcc0ee643622e5e30760/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f776174747061642d6d656469612d736572766963652f53746f7279496d6167652f563547616c68636461524e6943413d3d2d3231373035333430382e313433303364343034343036633337652e676966') !important;
+    max-width: 260px;
+	overflow: hidden;
+	padding: 0 0 5px 0;
+	margin: 0 auto;
+	margin-bottom: 15px;
+}
+img[src$="//static.lioden.com/images/layout/cavedefault.jpg"] {
+    content: url('https://images6.alphacoders.com/131/thumb-1920-1316755.jpg') !important;
+ 	max-width: 260px;
+	overflow: hidden;
+	padding: 0 0 5px 0;
+	margin: 0 auto;
+	margin-bottom: 15px;
+}
+.mound-grid img {
+background: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2adbd521-1a22-4288-9ba1-013e56867570/di6nlge-8ed680a6-0881-41f2-b4d1-9f2d39ff3c9c.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi8yYWRiZDUyMS0xYTIyLTQyODgtOWJhMS0wMTNlNTY4Njc1NzAvZGk2bmxnZS04ZWQ2ODBhNi0wODgxLTQxZjItYjRkMS05ZjJkMzlmZjNjOWMuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.zLcIinbkE39bWx6nXTH-ZuaViJUwvCckQnH2hJBONTg");
+width: 0;
+height: 0;
+padding-top: 70px;
+padding-right: 60px;
+background-size: 80%;
+background-position: 50% !important;
+background-repeat: no-repeat;
+border-radius: 12px;
+}
+
+/* Adds little icons on energ / achievements / etc boxes */
+
+.col-xs-6 h3 .floatright {
+content: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4fc88ef0-8e54-4920-82ec-51e6d2fa36e2/d5gzl3y-a0b15572-f2fc-4597-ae39-b122075117ef.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi80ZmM4OGVmMC04ZTU0LTQ5MjAtODJlYy01MWU2ZDJmYTM2ZTIvZDVnemwzeS1hMGIxNTU3Mi1mMmZjLTQ1OTctYWUzOS1iMTIyMDc1MTE3ZWYuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.R6bLH549xSQu3VNL1Jok37UE0H6odLnsWJTLtYu7F7o') !important;
+position: absolute !important;
+top: 15% !important;
+left: 90% !important;
+z-index: 1 !important;
+width: 60px;
+height: 60px;
+transform: scaleX(1);
+margin-bottom: -40px;
+}
+div.col-xs-5> a:nth-child(1) > h3 > div {
+content: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e2cfef2b-f9b7-42f2-8975-b19f2440cc88/d8zhdrl-1a4d2388-4c11-4366-9355-07bd6c147be5.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lMmNmZWYyYi1mOWI3LTQyZjItODk3NS1iMTlmMjQ0MGNjODgvZDh6aGRybC0xYTRkMjM4OC00YzExLTQzNjYtOTM1NS0wN2JkNmMxNDdiZTUuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.dosobi-WU_jh4MCsNKlsNP5rMCizNNn_LMrGqi7hm6s");
+position: absolute;
+top: -8% !important;
+left: 90% !important;
+z-index: 1 !important;
+width: 60px;
+height: 77px;
+transform: scaleX(1);
+}
+
+/* pagedoll */
+.container.main::after {
+background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c1ea715c-7828-4bc2-b7d5-ea9144f2cc50/dcj396t-13c412bf-261f-43ee-a823-7e1d7e87cd85.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jMWVhNzE1Yy03ODI4LTRiYzItYjdkNS1lYTkxNDRmMmNjNTAvZGNqMzk2dC0xM2M0MTJiZi0yNjFmLTQzZWUtYTgyMy03ZTFkN2U4N2NkODUuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ZYoIDl125Fk0hfoCokR7AgGBgLf8b8SYUbZIdN4e5m8');
+background-size: cover;
+position: fixed;
+display: block;
+height: 280px;
+width: 230px;
+right: 10px;
+bottom: 0rem;
+z-index: 100;
+pointer-events:none;
+}
+
+.breadcrumb::after {
+content: "Edits by doge fruit (#45943)";
+color: #6c252091;
+position: absolute;
+font-size: 12px;
+right: 13%;
+z-index: 100;
+}
+
+.emoteList {
+background: linear-gradient(180deg, #D0C9AC, #EFE9EC);
+box-shadow: 0 1px 2px rgba(0,0,0,0.5);
+border: 1px solid #6d6a5d;
+border-radius: 10px;
+display: none;
+padding: 6px;
+position: absolute;
+text-align:center;
+top: 32px;
+width: 184px;
+min-height: 120px;
+}
+
+.BOX {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100px;
+margin: 50px;
+background-color: #ffffff00;
+overflow: hidden;
+border-radius: 10px !important;
+}
+.expanding-box:hover {
+width: 500px;
+height: 400px;
+overflow:hidden;
+word-wrap: break-word;
+overflow: scroll;
+border-radius: 10px !important;
+}
+.expanding-box {
+width: 510px;
+height: 56px;
+overflow:hidden;
+background-color: linear-gradient(180deg, #949055, #DDBB57);
+transition: width 5.5s, height 5.5s;
+border-radius: 10px !important;
+}
+
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex;
+}
+
+.block {
+    background: linear-gradient(180deg, #949055, #DDBB57);
+    width: 300px;
+    height: 400px;
+    border: 0px solid;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 5px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    padding: 10px;
+  }
+  .block2 {
+    background: linear-gradient(180deg, #949055, #DDBB57);
+    width: 250px;
+    height: 200px;
+    border: 0px solid;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin: 5px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    padding: 10px;
+  }
+  .block3 {
+    background: linear-gradient(180deg, #949055, #DDBB57);
+    width: 250px;
+    height: 200px;
+    border: 0px solid;
+    border-radius: 10px;
+    box-sizing: border-box;
+    align-self: flex-end;
+    margin-left: -255px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    padding: 10px;
+  }
+
+.sidescrollers {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex;
+}
+
+.scroll1{
+  border: 0px;
+  width: 350px;
+  height: 200px;
+  text-align: center;
+  margin: 10px;
+  background: linear-gradient(180deg, #949055, #DDBB57);
+  border-radius: 15px;
+  padding: 15px;
+  overflow: auto;
+}
+.scroll2{
+  border: 0px;
+  width: 350px;
+  height: 200px;
+  text-align: center;
+  margin: 10px;
+  background: linear-gradient(180deg, #949055, #DDBB57);
+  border-radius: 15px;
+  padding: 15px;
+  overflow: auto;
+}
+
+/* Boxes show on mobile */
+
+@media only screen and (max-width: 767px) {
+.container.main .hidden-xs {
+display: block !important;
+}
+}
+
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+display: block !important;
+}
+
+
+@media only screen and (min-width: 1200px) {
+div.quote {
+width: 790px;
+}
+}
