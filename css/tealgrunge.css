@@ -1,0 +1,780 @@
+/* FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=Special+Elite&display=swap');
+
+/* BACKGROUND */
+
+body {
+background: url('https://images3.alphacoders.com/718/thumb-1920-718138.jpg') center center fixed;
+background-size: cover;
+background-repeat: no-repeat;
+font-family: "Special Elite", system-ui !important;
+color: #000000 !important;
+}
+
+/* Right Side Panel Background */
+
+.container.main {
+background: linear-gradient(180deg, #95d5b2e6, #95d5b278);
+border-radius: 20px !important;
+box-shadow:  0 0 5px #6fff84,0 0 8px #D8F3DC;
+}
+
+/* Left Side Panel Background */
+
+.col-md-9 {
+background: #ffffff00;
+border-radius: 20px !important;
+}
+
+.col-md-3 .panel {
+    color: #D8F3DC;
+}
+
+/* Top + Navigation Bars */
+
+.topbar {
+background: linear-gradient(180deg, #1B4332, #2D6A4F);
+border: 1px solid #0e3b2c;
+color: #74C69D;
+border-radius: 20px;
+}
+
+.topbar a:link, .topbar a:visited, .topbar a:active {
+color: #B7E4C7;
+text-decoration: none;
+font-family: "Special Elite", system-ui;
+font-weight: 400;
+}
+.topbar a:hover {
+color: #ffffff;
+transition: all 0.3s ease-in-out 0.1s;
+}
+
+.navbar {
+background: linear-gradient(180deg, #1B4332, #2D6A4F);
+border: 1px solid #0e3b2c;
+border-radius: 20px;
+font-family: "Rubik Dirt", system-ui;
+}
+
+/* Navigation Bar Text & Background */
+
+.navbar li a {
+color: #081C15 !important;
+}
+
+.navbar li a:hover {
+background: none !important;
+transform: scale(1.2);
+color: #B7E4C7 !important;
+transition: all 0.3s ease-in-out 0.1s;
+border-radius: 10px;
+text-shadow: 0 0 2px #000000, 0 0 3px #000000;
+}
+
+/* Home & Den Banner, Left Side Panel */
+
+.breadcrumb {
+background: #40916cd6 !important;
+border: 1px solid #2D6A4F;
+border-radius: 20px;
+}
+.breadcrumb .active {
+color: #B7E4C7;
+}
+
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+.breadcrumb::after {
+right: 20%
+}
+}
+
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+.breadcrumb::after {
+right: 20%
+}
+}
+
+
+@media only screen and (max-width: 767px) {
+.breadcrumb::after {
+right: 22%
+}
+}
+
+/* Bookmark / Switch Acc Button */
+.select-control,
+a.button,
+button.button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"]
+{
+	color: #D8F3DC;
+	border: 1px solid #1B4332;
+    background: #2D6A4F;
+	text-shadow: 1px 1px 0px #ffffff00;
+	font-weight: bold;
+	font-size: 13px;
+	padding: 3px 12px;
+	margin: 2px 0;
+	border-radius: 15px;
+}
+.select-control:hover,
+a.button:hover,
+button.button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover 
+{
+	color: #081C15;
+	border: 1px solid #1B4332;
+    background: #52B788;
+	text-shadow: 0 0 1px #000000, 0 0 2px #000000;
+	font-weight: bold;
+	font-size: 13px;
+	padding: 3px 12px;
+	margin: 2px 0;
+	border-radius: 15px;
+    transform: scale(1.1);
+    transition: transform .3s;
+}
+
+/* Alerts (adjust later) */
+.alert-danger {
+text-align: left;
+background-color: #081c15d1;
+border-color: #ffffff00;
+color: #D8F3DC;
+border-radius: 20px !important;
+}
+.alert-success {
+text-align: left;
+background-color: #d8f3dcf2;
+border-color: #ffffff00;
+color: #081c15;
+border-radius: 20px !important;
+}
+
+/* Big Den Header + Second Den Header + Sidebar Headers */
+
+h1 {
+color: #081C15;
+font-size: 40px;
+text-align: center;
+font-family: "Rubik Dirt", system-ui;
+}
+h2 {
+color: #081C15;
+font-size: 25px;
+text-align: center;
+font-family: "Rubik Dirt", system-ui;
+}
+h3 {
+color: #081C15 !important;
+font-size: 18px !important;
+font-family: "Rubik Dirt", system-ui;
+}
+
+/* Top code for sidebar border / bottom for boxes within sidebar (energy / game time / etc) */
+
+.sidebar {
+border: 0px solid #ffffff !important;
+border-radius: 0px !important;
+}
+.panel {
+background: linear-gradient(180deg, #1B4332, #2D6A4F) !important;
+border: 1px solid #0e3b2c !important;
+box-shadow: 1px 1px #ffffff00 !important;
+border-radius: 10px !important;
+}
+
+/* Bar Background */
+.progress {
+background: #D8F3DC;
+border-radius: 10px !important;
+}
+
+/* Individual Bar Colors */
+
+.progress:nth-child(1) .progress-bar {
+background: linear-gradient(90deg, #6fff84, #3ad150);
+border-radius: 25px !important;
+}
+.progress:nth-child(2) .progress-bar {
+background: linear-gradient(90deg, #6fff84, #3ad150);
+border-radius: 25px !important;
+}
+.progress:nth-child(3) .progress-bar {
+background: linear-gradient(90deg, #6fff84, #3ad150);
+border-radius: 25px !important;
+}
+.progress:nth-child(4) .progress-bar {
+background: linear-gradient(90deg, #6fff84, #3ad150);
+border-radius: 25px !important;
+}
+.progress:nth-child(5) .progress-bar {
+background: linear-gradient(90deg, #6fff84, #3ad150);
+border-radius: 25px !important;
+}
+
+/* Bar Text */
+.progress div {
+color: #2D6A4F !important;
+}
+
+#commentBox {
+background: linear-gradient(90deg, #B7E4C7, #40916C) !important;
+border-radius: 12px !important;
+border: 1px solid #1f752c !important;
+box-shadow: 1px 1px 2px #1f752c !important;
+height: 220px !important;
+}
+
+div.comment {background: #ffffff00 !important;
+border-bottom: 0px;
+font-weight: bold;
+color: #1B4332;}
+
+div#makeComment {background: #ffffff00 !important;
+border-radius: 10px;
+}
+
+input#comment {background: linear-gradient(90deg, #B7E4C7, #40916C) !important;
+border-color: #1B4332 !important;
+box-shadow: 1px 1px 2px #1f752c !important;
+}
+
+small.text-muted {color: #379545;}
+small.text-muted a {color: #00792b;}
+
+input[type="button"].bad {background: #2D6A4F !important;}
+
+#commentBox::-webkit-scrollbar {
+width: 5px;
+height: 5px;  
+}
+#commentBox::-webkit-scrollbar-track {
+background: #D8F3DC;
+border-radius: 20px;  
+}
+#commentBox::-webkit-scrollbar-thumb {
+background: linear-gradient(180deg, #1B4332, #3ad150);
+border-radius: 10px; 
+}
+
+/* Chat CSS overrides */
+
+.s-chat-message:nth-child(even) {
+background: #6fff84bd;
+color: #086515 !important;
+}
+.s-chat-message:nth-child(odd) {
+background: #3ad150ba;
+color: #086515 !important;
+}
+
+.s-chat-message_timestamp /* Timestamps */ {
+	color: 	#ffffff !important;
+}
+
+#fra_chatContainer .channelMenu .channelSwitcher {
+color: #1B4332;
+}
+#fra_chatContainer .channelMenu .channelSwitcher:hover {
+background: #B7E4C7;
+color: #40916C;
+}
+#fra_chatContainer .channelMenu .channelSwitcher.active {
+background: #B7E4C7;
+color: #40916C;
+}
+
+.s-chat-message_claim {
+background: #086515;
+border-bottom: 1px solid #ffffff00;
+color: #B7E4C7;
+}
+
+.s-chat-message__pinned /* Pinned Message */ {
+	background: #086515 !important;
+        color: 	#B7E4C7 !important;
+	border: 1px solid #ffffff00 !important;
+}
+
+/* Lion Info Table Panel */
+
+.table {
+background: linear-gradient(180deg, #1B4332, #2D6A4F) !important;
+border: solid #081C15 !important;
+border-width: 1px !important;
+border-collapse: separate;
+border-radius: 10px;
+box-shadow: 1px 1px 2px #081C15!important;
+}
+
+/* Lion Info Panel Headers */
+
+.table .top, .table th {
+background: linear-gradient(180deg, #081C15, #081c1573);
+padding: 8px 20px;
+font-size: 15px;
+font-weight: normal;
+border-radius: 10px;
+font-family: "Rubik Dirt", system-ui;
+}
+
+.table .bottom {
+text-align: center;
+background: linear-gradient(180deg, #081c1573, #081C15);
+border-radius: 10px;
+font-family: "Rubik Dirt", system-ui;
+}
+
+/* Code for Lead's Name Link on the Info Table */
+
+.table .top a:link, .table .top a:active, .table .top a:visited, .table th a:link, .table th a:active, .table th a:visited {
+color: #B7E4C7;
+border-bottom: 1px none #ffffff00 !important;
+}
+.table .top a:hover, .table th a:hover {
+color: #ffffff;
+transition: all 0.3s ease-in-out 0.2s;
+}
+
+/* Code for Link at bottom of Info Table, the number of muties in pride */
+
+.table .bottom a:link, .table .bottom a:visited, .table .bottom a:active {
+color: #B7E4C7;
+text-decoration: none;
+}
+.table .bottom a:hover {
+text-decoration: none;
+color: #ffffff;
+transition: all 0.3s ease-in-out 0.2s;
+}
+
+/* Color inside lion info panel box */
+
+.inner-table .left {
+background: #40916cc9 !important;
+color: #B7E4C7 !important;
+text-align: center;
+border-radius: 12px !important;
+font-family: "Special Elite", system-ui !important;
+font-size: 13px;
+}
+
+.inner-table .right {
+background: none;
+border-radius: 0px !important;
+text-align: center;
+}
+td.right {
+border-radius: 0px !important;
+}
+.right_odd {
+background: none !important;
+}
+
+/* Changes color behind Unsorted, Caves, etc */
+
+.cave-grid,
+.mound-grid {
+background: linear-gradient(90deg, #1B4332, #2D6A4F);
+border: solid #081C15 !important;
+border-width: 1px !important;
+border-radius: 10px !important;
+box-shadow: 1px 1px 2px #081C15 !important;
+}
+
+.cave-grid:hover {
+transform: scale(1.1);
+transition: transform .2s;
+}
+.mound-grid:hover {
+transform: scale(1.1);
+transition: transform .2s;
+}
+
+/* Feed All Play All */
+
+.feature {
+background: linear-gradient(180deg, #1B4332, #2D6A4F) !important;
+border-color: #081C15 !important;
+border-style: solid !important;
+border-width: 1px !important;
+border-radius: 10px !important;
+}
+
+/* Dynasty, Beetle Book, etc */
+
+.feature,
+div.left {
+background: linear-gradient(180deg, #1B4332, #2D6A4F);
+border: 1px solid #081C15;
+border-radius: 20px !important;
+box-shadow: 1px 1px 2px #081C15 !important;
+}
+div.col-md-3.col-sm-6.col-xs-6.mb-2.dynastylist {
+width: 20%;}
+
+img[src$="den_beetlebook.png"] {
+background: url('https://64.media.tumblr.com/b9796a2168867294109a38951eddb0f0/600cf18afec0c933-89/s400x600/cbecf6dd639417457013e40de6d969e115873847.pnj') !important;
+width: 0;
+height: 0;
+padding-top: 55px !important;
+padding-right: 30px !important;
+background-size: 42% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+img[src$="den_showcase.png"] {
+background: url('https://64.media.tumblr.com/bc6720c3f46d6f95991cceeb8e0adae3/600cf18afec0c933-fa/s400x600/d9930e0a9c094503531b1ac17abc45463a4a89f9.pnj') !important;
+width: 0;
+height: 0;
+padding-top: 55px !important;
+padding-right: 30px !important;
+background-size: 42% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+img[src$="den_achievements.png"] {
+background: url('https://64.media.tumblr.com/2627b990e53d1369d75116ca5642b728/600cf18afec0c933-d2/s400x600/377f0884dbbb4cc289337c3c644ad219c6333edc.pnj') !important;
+width: 0;
+height: 0;
+padding-top: 55px !important;
+padding-right: 30px !important;
+background-size: 42% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+img[src$="den_ancestorsfem.png"] {
+background: url('https://64.media.tumblr.com/2de86e14ef6511cf249eae0b3c5bb336/600cf18afec0c933-b0/s400x600/b8b39c07a1761bf65de6d5e9fb1a3f4744b3f73c.pnj') !important;
+width: 0;
+height: 0;
+padding-top: 55px !important;
+padding-right: 30px !important;
+background-size: 42% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+img[src$="den_ancestors.png"] {
+background: url('https://64.media.tumblr.com/c4eb7b6c7b67b513efa6b02f464016ab/600cf18afec0c933-92/s400x600/7946742c34ae48ad9f496fafd93d9a18f758c2e9.pnj') !important;
+width: 0;
+height: 0;
+padding-top: 55px !important;
+padding-right: 30px !important;
+background-size: 42% !important;
+background-position: 50% !important;
+background-repeat: no-repeat !important;
+}
+
+/* Block of color behind Territory Description, etc*/
+
+.table .left {
+background: none;
+border-radius: 0px;
+}
+input,
+select,
+textarea {
+background: #d8f3dcd9 !important;
+border: none !important;
+border-radius: 10px !important;
+color: #1B4332 !important;
+box-shadow: none !important;
+text-shadow: none !important;
+}
+
+/* Footer all the way at bottom. For the Terms of Service, Copyright, etc at bottom of page */
+
+.footer {
+padding-top: 20px;
+margin-bottom: 30px;
+color: #6fff84 !important;
+}
+.footer a:link, .footer a:visited, .footer a:active {
+color: #6fff84bd !important;
+border-bottom: 1px solid #95D5B2;
+}
+
+/* Links */
+
+a:link, a:visited, a:active {
+color: #0b2b1f;
+text-decoration: none;
+font-weight: bold;
+}
+a:hover {
+color: #000000;
+text-decoration: none;
+font-weight: bold;
+transition: all 0.3s ease-in-out 0.1s;
+}
+
+/* Scroll Bar Width, Backgound, Thumb */
+
+::-webkit-scrollbar {
+width: 10px;
+}
+::-webkit-scrollbar-track {
+background: #D8F3DC;
+}
+::-webkit-scrollbar-thumb {
+background: linear-gradient(180deg, #1B4332, #3ad150);
+border-radius: 10px;
+}
+
+/* Lion Icon + Avatar Opacity */
+
+div#lion_image {
+opacity: 1;
+}
+table#player img {
+opacity: 1;
+}
+.table#player hr {
+border-top-color: #00000000;
+}
+
+/* Shape of Lion + User Avatar */
+
+div#lion_image {
+	border-radius: 20% !important;
+	overflow: hidden;
+	margin-top: 15px; 
+	margin-left: 12px;
+}
+
+table#player img {
+border-radius: 15% !important;
+overflow: hidden;
+}
+
+/* Logo Replacer */
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+content: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f7a64f39-be09-477a-943a-734bc5c75df6/d73y2mt-98a5e549-067d-4e3c-9678-065ad5be7ef6.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9mN2E2NGYzOS1iZTA5LTQ3N2EtOTQzYS03MzRiYzVjNzVkZjYvZDczeTJtdC05OGE1ZTU0OS0wNjdkLTRlM2MtOTY3OC0wNjVhZDViZTdlZjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.sMy97FAp1r2NhBeWFAMHeyGaqfF2tuuGcUGCHAYo8ZM');
+margin-top: -30px;
+}
+
+/* Cave + Mounds Pics */
+
+div.cave-grid > img {
+    height: 130px;
+    width: 200px;
+    border-radius: 10px !important;
+    margin-bottom: 3px;
+    width: 100%;
+}
+
+img[src$="//static.lioden.com/images/layout/unsortedlionsbanner.png"] {
+    content: url('https://i.8upload.com/image/fd1a8d95f76055be/pin-tinted.jpg') !important;
+    max-width: 260px;
+	overflow: hidden;
+	padding: 0 0 5px 0;
+	margin: 0 auto;
+	margin-bottom: 15px;
+}
+img[src$="//static.lioden.com/images/layout/nestingbanner.png"] {
+    content: url('https://i.8upload.com/image/21f8dd18c0b88430/a5d8fbe9864047dbb7b4bc17331b1cd1-tinted.jpg') !important;
+    max-width: 260px;
+	overflow: hidden;
+	padding: 0 0 5px 0;
+	margin: 0 auto;
+	margin-bottom: 15px;
+}
+img[src$="//static.lioden.com/images/layout/prideoverviewbanner.png"] {
+    content: url('https://i.8upload.com/image/70ec6f5762fd46af/butto-tinted.jpg') !important;
+    max-width: 260px;
+	overflow: hidden;
+	padding: 0 0 5px 0;
+	margin: 0 auto;
+	margin-bottom: 15px;
+}
+img[src$="//static.lioden.com/images/layout/cavedefault.jpg"] {
+    content: url('https://i.8upload.com/image/95c4d1de3b9fb27d/imageedit_2_5171058958.jpg') !important;
+ 	max-width: 260px;
+	overflow: hidden;
+	padding: 0 0 5px 0;
+	margin: 0 auto;
+	margin-bottom: 15px;
+}
+.mound-grid img {
+background: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f181cda0-75fb-463a-8a66-0ae1a4de10c2/djxn513-766bebec-fdba-4c17-8c80-3c0d84e7a8b3.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9mMTgxY2RhMC03NWZiLTQ2M2EtOGE2Ni0wYWUxYTRkZTEwYzIvZGp4bjUxMy03NjZiZWJlYy1mZGJhLTRjMTctOGM4MC0zYzBkODRlN2E4YjMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qZ_h1bVkhKQkL3eIqmAYEhTvLz3-b8pV-KDFMgIVyac");
+width: 0;
+height: 0;
+padding-top: 60px;
+padding-right: 100px;
+background-size: 100%;
+background-position: 50% !important;
+background-repeat: no-repeat;
+border-radius: 12px;
+}
+
+/* pagedoll */
+.container.main::after {
+background-image: url('https://64.media.tumblr.com/a708f44912c0a4bd817433590904b9b6/6c1e213ee530d2f8-72/s250x400/7f63a01108f2f84dda07976031c8eb26d98116f5.gifv');
+background-size: cover;
+position: fixed;
+display: block;
+height: 260px;
+width: 260px;
+right: 0px;
+bottom: 0rem;
+z-index: 100;
+pointer-events:none;
+}
+
+.breadcrumb::after {
+content: "Edits by doge fruit (#45943)";
+color: #d8f3dcb3;
+position: absolute;
+font-size: 12px;
+right: 15%;
+z-index: 100;
+}
+
+.emoteList {
+background: linear-gradient(180deg, #D8F3DC, #548a6d);
+box-shadow: 0 1px 2px rgba(0,0,0,0.5);
+border: 1px solid #2D6A4F;
+border-radius: 10px;
+display: none;
+padding: 6px;
+position: absolute;
+text-align:center;
+top: 32px;
+width: 184px;
+min-height: 120px;
+}
+
+.BOX {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100px;
+margin: 50px;
+background-color: #ffffff00;
+overflow: hidden;
+border-radius: 10px !important;
+}
+.expanding-box:hover {
+width: 500px;
+height: 400px;
+overflow:hidden;
+word-wrap: break-word;
+overflow: scroll;
+border-radius: 10px !important;
+}
+.expanding-box {
+width: 510px;
+height: 56px;
+overflow:hidden;
+background-color: linear-gradient(180deg, #6fff84, #3ad150);
+transition: width 5.5s, height 5.5s;
+border-radius: 10px !important;
+}
+
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex;
+}
+
+.block {
+    background: linear-gradient(180deg, #6fff84, #3ad150);
+    width: 300px;
+    height: 400px;
+    border: 0px solid;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 5px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    padding: 10px;
+  }
+  .block2 {
+    background: linear-gradient(180deg, #6fff84, #3ad150);
+    width: 250px;
+    height: 200px;
+    border: 0px solid;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin: 5px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    padding: 10px;
+  }
+  .block3 {
+    background: linear-gradient(180deg, #6fff84, #3ad150);
+    width: 250px;
+    height: 200px;
+    border: 0px solid;
+    border-radius: 10px;
+    box-sizing: border-box;
+    align-self: flex-end;
+    margin-left: -255px;
+    overflow: scroll;
+    overflow-x: hidden;
+    text-align: center;
+    padding: 10px;
+  }
+
+.sidescrollers {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex;
+}
+
+.scroll1{
+  border: 0px;
+  width: 350px;
+  height: 200px;
+  text-align: center;
+  margin: 10px;
+  background: linear-gradient(180deg, #6fff84, #3ad150);
+  border-radius: 15px;
+  padding: 15px;
+  overflow: auto;
+}
+.scroll2{
+  border: 0px;
+  width: 350px;
+  height: 200px;
+  text-align: center;
+  margin: 10px;
+  background: linear-gradient(180deg, #6fff84, #3ad150);
+  border-radius: 15px;
+  padding: 15px;
+  overflow: auto;
+}
+
+/* Boxes show on mobile */
+
+@media only screen and (max-width: 767px) {
+.container.main .hidden-xs {
+display: block !important;
+}
+}
+
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+display: block !important;
+}
+
+
+@media only screen and (min-width: 1200px) {
+div.quote {
+width: 790px;
+}
+}
