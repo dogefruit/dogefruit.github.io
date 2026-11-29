@@ -1,1184 +1,670 @@
 /* FONT (From Google Fonts) */
 
-
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
-
 
 /* BACKGROUND */
 
-
 body {
-
 background: url('https://i.imgur.com/vYNcfTK.jpeg') center center fixed;
-
 background-size: cover;
-
 background-repeat: no-repeat;
-
-font-family: ‘Playfair Display’ !important;
-
+font-family: "Playfair Display" !important;
 color: #FF0000 !important;
-
 }
-
 
 /* Right Side Panel Background */
 
-
 .container.main {
-
-background: #000000;
-
+background: #0000008c;
 border-style: none !important;
-
 border-radius: 10px !important;
-
 box-shadow: none;
-
 }
-
 
 /* Left Side Panel Background */
 
-
 .col-md-9 {
-
 background: #ffffff00;
-
 border-right: none;
-
 border-radius: 10px !important;
-
 }
-
 
 .col-md-3 .panel {
-
-color: TEXT COLOR;
-
+color: #FF0000;
 }
-
 
 /* Top + Navigation Bars */
 
-
 .topbar {
-
-background: linear-gradient(180deg, #000000, #FF0000);
-
-border: 1px solid #FF0000;
-
+background: linear-gradient(180deg, #000000, #ff0000);
+border: 1px solid #000000;
 color: #000000;
-
 border-radius: 12px;
-
 }
-
 
 .topbar a:link, .topbar a:visited, .topbar a:active {
-
 color: #FFFFFF;
-
 text-decoration: none;
-
-font-family: ‘Playfair Display’;
+font-family: "Playfair Display";
 
 }
-
 .topbar a:hover {
-
-color: #FF0000;
-
+color: #ff0000;
 transition: all 0.3s ease-in-out 0.1s;
-
 }
-
 
 /* Navigation Bar Text & Background */
 
-
 .navbar {
-
 background: #000000;
-
 border-radius: 10px;
-
 border: 1px solid #FF0000;
-
-font-family: ‘Playfair Display’;
-
+font-family: "Playfair Display";
 }
 
 
 .navbar li a {
-
 color: #FF0000 !important;
-
 }
-
 
 .navbar li a:hover {
-
-background: #000000 !important;
-
-color: #FF0000 !important;
-
+background: #00000000 !important;
+color: #ff0000 !important;
 transition: transform .2s;
-
 transform: scale(1.2);
-
 border-radius: 10px;
-
 }
-
 
 /* Home & Den Banner, Left Side Panel */
 
-
 .breadcrumb {
-
 background: #000000 !important;
-
 border-style: none;
-
 border-radius: 20px;
-
 }
-
 
 .breadcrumb .active {
-
 color: #FF0000;
-
 }
-
 
 @media only screen and (max-width: 1199px) and (min-width: 992px) {
-
 .breadcrumb::after {
-
 right: 20%
-
 }
-
 }
-
 
 
 @media only screen and (max-width: 991px) and (min-width: 768px) {
-
 .breadcrumb::after {
-
 right: 20%
-
 }
-
 }
-
 
 
 @media only screen and (max-width: 767px) {
-
 .breadcrumb::after {
-
 right: 22%
-
 }
-
 }
-
 
 /* Bookmark / Switch Acc Button */
 
-
-.select-control,
-
-a.button,
-
-button.button,
-
-input[type="button"],
-
-input[type="submit"],
-
-input[type="reset"]
-
+.select-control, a.button, button.button,
+input[type="button"], input[type="submit"], input[type="reset"]
 {
-
 color: #FF0000;
-
 border: 0px solid #ffffff;
-
 background: #000000;
-
 text-shadow: 1px 1px 0px #ffffff00;
-
 font-weight: bold;
-
 font-size: 13px;
-
 padding: 3px 12px;
-
 margin: 2px 0;
-
 border-radius: 15px;
-
 }
 
-.select-control:hover,
-
-a.button:hover,
-
-button.button:hover,
-
-input[type="button"]:hover,
-
-input[type="submit"]:hover,
-
-input[type="reset"]:hover
-
+.select-control:hover, a.button:hover, button.button:hover,
+input[type="button"]:hover, input[type="submit"]:hover, input[type="reset"]:hover
 {
-
-color: #FF0000;
-
+color: #000000;
 border: 0px solid #ffffff;
-
-background: #000000;
-
+background: #660000;
 text-shadow: 1px 1px 0px #ffffff00;
-
 font-weight: bold;
-
 font-size: 13px;
-
 padding: 3px 12px;
-
 margin: 2px 0;
-
 border-radius: 15px;
-
 }
-
 
 /* Alerts (adjust later) */
 
-
 .alert-danger {
-
 text-align: left;
-
-background-color: #000000;
-
+background-color: #484848;
 border-color: #ffffff00;
-
 color: #FF0000;
-
 border-radius: 10px !important;
-
 }
-
 
 .alert-success {
-
 text-align: left;
-
-background-color: #000000;
-
+background-color: #660000;
 border-color: #ffffff00;
-
 color: #FF0000;
-
 border-radius: 10px !important;
-
 }
-
 
 /* Big Den Header + Second Den Header + Sidebar Headers */
 
-
 h1 {
-
-color: #FF0000
-
+color: #FF0000;
 font-size: 35px;
-
 text-align: center;
-
-font-family: ‘Playfair Display’ !important;
-
+font-family: "Playfair Display" !important;
 text-decoration: none;
-
 }
-
 
 h2 {
-
 color: #FF0000;
-
 font-size: 20px;
-
 text-align: center;
-
 text-decoration: none;
-
-font-family: ‘Playfair Display’ !important;
-
+font-family: "Playfair Display" !important;
 }
-
 
 h3 {
-
 color: #FF0000 !important;
-
 font-size: 18px !important;
-
-font-family: ‘Playfair Display’ !important;
-
+font-family: "Playfair Display"!important;
 }
-
 
 /* Top code for sidebar border / bottom for boxes within sidebar (energy / game time / etc) */
 
-
 .sidebar {
-
 border: 0px solid #ffffff !important;
-
 border-radius: 0px !important;
-
 }
 
 .panel {
-
 background: #000000 !important;
-
 border: 1px solid #FF0000 !important;
-
 box-shadow: none !important;
-
 border-radius: 10px !important;
-
 }
 
 /* Bar Background */
 
 .progress {
-
-background: COLOR;
-
+background: #484848;
 border-radius: 10px !important;
-
 }
-
 
 /* Individual Bar Colors */
 
-
 .progress:nth-child(1) .progress-bar {
-
 background: #FF0000;
-
 border-radius: 25px !important;
-
 }
-
 .progress:nth-child(2) .progress-bar {
-
 background: #FF0000;
-
 border-radius: 25px !important;
-
 }
-
 .progress:nth-child(3) .progress-bar {
-
 background: #FF0000;
-
 border-radius: 25px !important;
-
 }
-
 .progress:nth-child(4) .progress-bar {
-
 background: #FF0000;
-
 border-radius: 25px !important;
-
 }
-
 .progress:nth-child(5) .progress-bar {
-
 background: #FF0000;
-
 border-radius: 25px !important;
-
 }
-
 
 /* Bar Text */
-
 .progress div {
-
 color: #FFFFFF !important;
-
 }
-
 
 /* Comments Box (wip / rarely use) */
 
-
 #commentBox {
-
 background: #000000 !important;
-
 border-radius: 10px !important;
-
 border: 1px solid #FFFFFF !important;
-
 height: 230px !important;
-
 }
-
 
 div.comment {background: #ffffff00 !important;
-
 border-bottom: 0px;
-
 font-weight: bold;
-
-color: TEXT COLOR;}
-
+color: #FF0000;}
 
 div#makeComment {background: #ffffff00 !important;
-
 border-radius: 10px;
-
 }
 
-
 input#comment {background: #000000 !important;
-
 color: #FF0000 !important;}
 
-
 small.text-muted {color: #FF0000;}
-
 small.text-muted a {color: #FFFFFF;}
-
 
 input[type="button"].bad {background: #FFFFFF !important;}
 
-
 #commentBox::-webkit-scrollbar {
-
 width: 5px;
-
 height: 5px;
-
 }
-
 
 #commentBox::-webkit-scrollbar-track {
-
-background: #000000;
-
+background: #484848;
 border-radius: 20px;
-
 }
-
 
 #commentBox::-webkit-scrollbar-thumb {
-
 background: #000000;
-
 border-radius: 10px;
-
 }
-
 
 /* Chat CSS overrides */
-
-
 .s-chat-message:nth-child(even) {
-
 background: #000000;
-
 color: #FF0000 !important;
-
 }
-
 
 .s-chat-message:nth-child(odd) {
-
 background: #000000;
-
 color: #FF0000 !important;
-
 }
-
 
 .s-chat-message_timestamp /* Timestamps */ {
-
 color: #FFFFFF !important;
-
 }
-
 
 #fra_chatContainer .channelMenu .channelSwitcher {
-
 color: #FF0000;
-
 }
-
 
 #fra_chatContainer .channelMenu .channelSwitcher:hover {
-
 background: #000000;
-
 color: #FF0000;
-
 }
-
 
 #fra_chatContainer .channelMenu .channelSwitcher.active {
-
 background: #000000;
-
 color: #FF0000;
-
 }
-
 
 .s-chat-message_claim {
-
-background: #000000;
-
+background: #484848;
 border-bottom: 1px solid #ffffff00;
-
 color: #FF0000;
-
 }
-
 
 .s-chat-message__pinned /* Pinned Message */ {
-
-background: #000000 !important;
-
+background: #484848 !important;
 color: #FF0000 !important;
-
 border: none !important;
-
 }
-
 
 /* Lion Info Table Panel */
 
-
 .table {
-
 background: #000000 !important;
-
 border: 1px solid #FF0000 !important;
-
 border-collapse: separate;
-
 border-radius: 10px;
-
 }
-
 
 /* Lion Info Panel Headers */
 
-
 .table .top, .table th {
-
-background-color: #000000;
-
+background-color: #00000000;
 padding: 8px 20px;
-
 font-size: 15px;
-
 font-weight: normal;
-
 border-radius: 10px;
-
 font-family: ‘Playfair Display’;
-
 }
-
 
 .table .bottom {
-
 text-align: center;
-
-background-color: #0000;
-
+background-color: #00000000;
 border-radius: 10px;
-
 font-family: ‘Playfair Display’;
-
 }
-
 
 .table .top a:link, .table .top a:active, .table .top a:visited, .table th a:link, .table th a:active, .table th a:visited {
-
-color: #0000;
-
+color: #7c7c7c;
 border-bottom: 0px solid #ffffff;
-
 }
-
 .table .top a:hover, .table th a:hover {
-
 color: #FFFFFF;
-
 }
-
 
 .table .bottom a:link, .table .bottom a:visited, .table .bottom a:active {
-
-color: #000000;
-
+color: #7c7c7c;
 text-decoration: none;
-
 }
-
 .table .bottom a:hover {
-
 color: #FFFFFF;
-
 }
 
+/* Color inside lion info panel box */
+
+.inner-table .left {
+background: #4848488c !important;
+color: #ffffff !important;
+text-align: center;
+border-radius: 12px !important;
+font-family: "Playfair Display" !important;
+font-size: 12px;
+}
+
+.inner-table .right {
+background: none;
+border-radius: 0px !important;
+text-align: center;
+}
+td.right {
+border-radius: 0px !important;
+}
+.right_odd {
+background: none !important;
+}
 
 /* Changes color behind Unsorted, Caves, etc */
 
-
-.cave-grid,
-
-.mound-grid {
-
+.cave-grid, .mound-grid {
 background: #000000;
-
 border: solid !important;
-
 border-width: 0px !important;
-
 border-radius: 10px !important;
-
 }
 
-
 .cave-grid:hover {
-
 transform: scale(1.1);
-
 transition: transform .2s;
-
 }
 
 .mound-grid:hover {
-
 transform: scale(1.1);
-
 transition: transform .2s;
-
 }
-
 
 /* Dynasty, Beetle Book, etc */
-
-
 /* Feed All Play All */
 
-
 .feature {
-
-background: #0000 !important;
-
+background: #000000 !important;
 color: #FF0000 !important;
-
 border-radius: 10px !important
-
 }
 
-
-.feature,
-
-div.left {
-
+.feature, div.left {
 background: #000000;
-
 border-radius: 20px;
-
 border: 1px solid #FF0000 !important;
-
 }
 
 img[src$="den_beetlebook.png"] {
-
 background: url('https://i.imgur.com/i40pPiX.jpeg') !important;
-
 width: 0;
-
 height: 0;
-
 padding-top: 80px !important;
-
 padding-right: 30px;
-
 background-size: 38% !important;
-
 background-position: center !important;
-
 background-repeat: no-repeat !important;
-
 }
 
 img[src$="den_showcase.png"] {
-
 background: url('https://i.imgur.com/G32jZDW.jpeg') !important;
-
 width: 0;
-
 height: 0;
-
 padding-top: 80px !important;
-
 padding-right: 30px;
-
 background-size: 38% !important;
-
 background-position: center !important;
-
 background-repeat: no-repeat !important;
-
 }
 
 img[src$="den_achievements.png"] {
-
 background: url('https://i.imgur.com/uFbGuxf.jpeg') !important;
-
 width: 0;
-
 height: 0;
-
 padding-top: 80px !important;
-
 padding-right: 30px;
-
 background-size: 38% !important;
-
 background-position: center !important;
-
 background-repeat: no-repeat !important;
-
 }
 
 img[src$="den_ancestorsfem.png"] {
-
 background: url('https://i.imgur.com/QBLxkqu.jpeg') !important;
-
 width: 0;
-
 height: 0;
-
 padding-top: 80px !important;
-
 padding-right: 30px;
-
 background-size: 38% !important;
-
 background-position: center !important;
-
 background-repeat: no-repeat !important;
-
 }
 
 img[src$="den_ancestors.png"] {
-
 background: url('https://i.imgur.com/QBLxkqu.jpeg') !important;
-
 width: 0;
-
 height: 0;
-
 padding-top: 80px !important;
-
 padding-right: 30px;
-
 background-size: 38% !important;
-
 background-position: center !important;
-
 background-repeat: no-repeat !important;
-
 }
-
 
 /* Block of color behind Territory Description, etc*/
 
-
 .table .left {
-
 background: #ffffff00;
-
 border-radius: 10px;
-
 }
 
-
-input,
-
-select,
-
-textarea {
-
-background: #000000 !important;
-
+input, select, textarea {
+background: #ffffffe0 !important;
 border: none !important;
-
 border-radius: 10px !important;
-
 color: #FF0000 !important;
-
 box-shadow: none !important;
-
 text-shadow: none !important
-
 }
-
 
 /* Copyright, Terms of Service, CoC, etc. */
 
-
 .footer {
-
 padding-top: 20px;
-
 margin-bottom: 30px;
-
 color: #FF0000 !important;
-
 }
-
 .footer a:link, .footer a:visited, .footer a:active {
-
 color: #FF0000 !important;
-
 border-bottom: 1px solid #000000;
-
 }
-
 
 /* Links */
 
-
 a:link, a:visited, a:active {
-
 color: #FF0000;
-
 text-decoration: none;
-
 font-weight: bold;
-
 }
-
 a:hover {
-
-color: #FF0000;
-
+color: #cb0000;
 text-decoration: none;
-
 font-weight: bold;
-
 }
-
 
 /* Scroll Bar Width, Background, Thumb */
 
-
 ::-webkit-scrollbar {
-
 width: 10px;
-
 border-radius: 10px;
-
 }
-
 ::-webkit-scrollbar-track {
-
-background: #000000;
-
-border-radius: 10px;
-
+background: #484848;
+border-radius: 0px;
 }
-
 ::-webkit-scrollbar-thumb {
-
 background: #000000;
-
 border-radius: 10px;
-
 }
-
 
 /* Lion Icon + Avatar Opacity */
 
-
 div#lion_image {
-
 opacity: 1;
-
 }
-
 table#player img {
-
 opacity: 1;
-
 }
-
 
 .table#player hr {
-
 border-top-color: #00000000;
-
 }
-
 
 /* Shape of Lion + User Avatar */
 
-
 div#lion_image {
-
 border-radius: 50% !important;
-
 overflow: hidden;
-
 margin-top: 15px;
-
 margin-left: 12px;
-
 }
 
-
 table#player img {
-
 border-radius: 20% !important;
-
 overflow: hidden;
-
 }
 
 /* Logo Replacer */
 
-
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 
-content: url('https://i.imgur.com/H2F4IuK.png');
-
+content: url('https://pngimg.com/uploads/call_of_duty/call_of_duty_PNG25.png');
+height: 100px;
+width: 180px;
 }
-
 
 /* Cave + Mounds Pics */
 
-
 div.cave-grid > img {
-
 height: 140px;
-
 width: 200px;
-
 border-radius: 10px !important;
-
 margin-bottom: 1px;
-
 width: 100%;
-
 }
-
 
 img[src$="//static.lioden.com/images/layout/unsortedlionsbanner.png"] {
-
 content: url('https://i.imgur.com/C5LOXtK.jpeg') !important;
-
 }
-
 img[src$="//static.lioden.com/images/layout/nestingbanner.png"] {
-
 content: url('https://i.imgur.com/mLWJsXB.jpeg') !important;
-
 }
-
 img[src$="//static.lioden.com/images/layout/prideoverviewbanner.png"] {
-
 content: url('https://i.imgur.com/dpuk4xH.jpeg') !important;
-
 }
-
 img[src$="//static.lioden.com/images/layout/cavedefault.jpg"] {
-
 content: url('https://i.imgur.com/oxajLNl.jpeg') !important;
-
 }
-
 
 .mound-grid img {
-
 background: url("https://i.imgur.com/THEoqLS.jpeg");
-
 width: 0;
-
 height: 0;
-
 padding-top: 100px;
-
 padding-right: 100px;
-
 background-position: center;
-
 background-size: 150px !important;
-
 border-radius: 12px;
-
 }
-
 
 /* pagedoll */
 
 .container.main::after {
-
-background-image: url('https://i.imgur.com/jAXotzF.jpeg');
-
+background-image: url('https://i.8upload.com/image/1945a81487f413f4/doll.png');
 background-size: cover;
-
 position: fixed;
-
 display: block;
-
-height:250px;
-
+height:390px;
 width:250px;
-
 right: 0px;
-
 bottom: 0rem;
-
 z-index: 100;
-
 pointer-events:none;
-
 }
-
 
 .emoteList {
-
 background: #000000;
-
 box-shadow: 0 1px 2px rgba(0,0,0,0.5);
-
 border: 1px solid #FF0000;
-
 border-radius: 10px;
-
 display: none;
-
 padding: 6px;
-
 position: absolute;
-
 text-align:center;
-
 top: 32px;
-
 width: 184px;
-
 min-height: 120px;
-
 }
 
-
 .BOX {
-
 display: flex;
-
 justify-content: center;
-
 align-items: center;
-
 height: 100px;
-
 margin: 50px;
-
 background-color: #ffffff00;
-
 overflow: hidden;
-
 border-radius: 10px !important;
-
 }
 
 .expanding-box:hover {
-
 width: 500px;
-
 height: 400px;
-
 overflow:hidden;
-
 word-wrap: break-word;
-
 overflow: scroll;
-
 border-radius: 10px !important;
-
 }
-
 .expanding-box {
-
 width: 510px;
-
 height: 56px;
-
 overflow:hidden;
-
-background-color: #000000;
-
+background-color: #303030;
 transition: width 5.5s, height 5.5s;
-
 border-radius: 10px !important;
-
 }
-
 
 /* Boxes show on mobile */
 
 
-
 @media only screen and (max-width: 767px) {
-
 .container.main .hidden-xs {
-
 display: block !important;
-
 }
-
 }
-
 
 
 @media only screen and (max-width: 991px) and (min-width: 768px) {
-
 display: block !important;
-
 }
 
 
-
 @media only screen and (min-width: 1200px) {
-
 div.quote {
-
 width: 790px;
-
 }
 }
